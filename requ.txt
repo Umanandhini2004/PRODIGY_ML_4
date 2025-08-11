@@ -1,0 +1,7 @@
+tensorflow>=2.10
+opencv-python
+matplotlib
+numpy
+scikit-learn
+kaggle      # optional, if you want to download from Kaggle CLI
+mediapipe   # optional, for robust hand detection
